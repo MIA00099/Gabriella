@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriella Events | Kigali Wedding Destination</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Styles -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+
+    :root {
+      --brand-pink: #f43f5e; /* Closest Tailwind rose-500 to the image */
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Scroll Reveal Animation Classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-40px);
+      transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
+
+    .reveal-left.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
+
+    .reveal-right.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .delay-100 { transition-delay: 100ms; }
+    .delay-200 { transition-delay: 200ms; }
+    .delay-300 { transition-delay: 300ms; }
+
+    /* Custom styling for the service cards overlapping effect */
+    .service-card-image {
+      height: 350px;
+      width: 100%;
+      object-fit: cover;
+    }
+    
+    .service-card-content {
+      width: 90%;
+      margin: -60px auto 0;
+      position: relative;
+      background: white;
+      padding: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      z-index: 10;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose-200 selection:text-rose-900">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-5">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <!-- Logo -->
+      <div id="logo-text" class="serif-font text-2xl font-bold tracking-wider text-white transition-colors duration-300">
+        Gabriella<span class="text-sm block text-center uppercase tracking-[0.3em] font-sans font-normal mt-1 opacity-80">Events</span>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div id="desktop-menu" class="hidden md:flex items-center space-x-8 text-sm font-medium text-white transition-colors duration-300">
+        <a href="#home" class="hover:text-rose-500 transition-colors">HOME</a>
+        <a href="#about" class="hover:text-rose-500 transition-colors">ABOUT</a>
+        <a href="#services" class="hover:text-rose-500 transition-colors">SERVICES</a>
+        <a href="#gallery" class="hover:text-rose-500 transition-colors">GALLERY</a>
+        <a href="#contact" class="hover:text-rose-500 transition-colors">CONTACT</a>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="hidden md:inline-block bg-rose-500 text-white px-6 py-3 text-xs font-semibold tracking-wider hover:bg-rose-600 transition-colors">
+        REQUEST A QUOTE
+      </a>
+      
+      <!-- Mobile menu icon -->
+      <div id="mobile-menu-icon" class="md:hidden text-white transition-colors duration-300">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex items-center justify-center">
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="1.PNG" 
+        alt="Elegant outdoor wedding reception" 
+        class="w-full h-full object-cover object-center"
+      />
+      <div class="absolute inset-0 bg-black/40"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
+      <h1 class="reveal text-white text-5xl md:text-7xl font-bold leading-tight mb-6 drop-shadow-lg">
+        MAKE YOUR WEDDING <br class="hidden md:block"/> MEMORABLE
+      </h1>
+      <p class="reveal delay-100 text-gray-100 text-lg md:text-xl font-light mb-10 max-w-2xl mx-auto drop-shadow-md">
+        The premier Kigali Wedding Destination. We turn your dream day into reality with our stunning gardens, big tents, and comprehensive event management.
+      </p>
+      <div class="reveal delay-200">
+        <a href="#contact" class="inline-block bg-rose-500 text-white px-8 py-4 text-sm font-semibold tracking-widest hover:bg-rose-600 transition-all hover:-translate-y-1 shadow-lg hover:shadow-rose-500/30">
+          BOOK YOUR VENUE
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      
+      <!-- Left: Image Collage -->
+      <div class="grid grid-cols-2 gap-4 h-[600px] reveal-left">
+        <div class="col-span-1 h-full">
+          <img 
+            src="5.PNG" 
+            alt="Happy couple in traditional attire" 
+            class="w-full h-full object-cover rounded-sm"
+          />
+        </div>
+        <div class="col-span-1 flex flex-col gap-4 h-full">
+          <img 
+            src="11.PNG" 
+            alt="Couple at reception" 
+            class="w-full h-[48%] object-cover rounded-sm"
+          />
+          <img 
+            src="10.PNG" 
+            alt="Elegant seating and decoration" 
+            class="w-full h-[48%] object-cover rounded-sm"
+          />
+        </div>
+      </div>
+
+      <!-- Right: Text Content -->
+      <div class="reveal-right">
+        <h4 class="text-rose-500 text-sm font-semibold tracking-widest mb-3 uppercase">About Gabriella Events</h4>
+        <h2 class="text-4xl md:text-5xl serif-font text-gray-900 mb-6 leading-tight">
+          BEST MEMORIABLE DAY <br/> OF YOUR LIFE
+        </h2>
+        <div class="text-gray-600 space-y-6 font-light leading-relaxed mb-10">
+          <p>
+            Located in the heart of Kimironko sangano, Kigali, Gabriella Events is not just a vendor—we are a comprehensive event management destination. We offer a physical, premium venue capable of transforming your vision into an unforgettable experience.
+          </p>
+          <p>
+            Whether you are local or organizing remotely from the diaspora, our professional team provides a seamless, high-fidelity booking experience. From our stunning Garden Setups to our Big Tent Receptions, outside catering, and custom decorations, we have everything to make your day perfect.
+          </p>
+        </div>
+        <a href="#services" class="inline-block bg-rose-500 text-white px-8 py-4 text-sm font-semibold tracking-widest hover:bg-gray-900 transition-colors">
+          DISCOVER SERVICES
+        </a>
+        
+        <!-- Decorative Rings Image -->
+        <div class="mt-12 flex justify-end">
+          <img src="https://cdn-icons-png.flaticon.com/512/3655/3655581.png" alt="Rings" class="w-24 opacity-80" style="filter: hue-rotate(-10deg) sepia(10%);" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-16 reveal">
+        <h2 class="text-4xl serif-font text-gray-900 inline-block relative">
+          OUR SERVICES
+          <span class="absolute left-1/2 -bottom-4 -translate-x-1/2 w-24 h-px bg-rose-200"></span>
+          <span class="absolute left-1/2 -bottom-[22px] -translate-x-1/2 text-rose-300">❁</span>
+        </h2>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-12">
+        
+        <!-- Service Card 1 -->
+        <div class="reveal delay-100 group cursor-pointer">
+          <img src="9.PNG" alt="Premium Venues" class="service-card-image transition-transform duration-700 group-hover:scale-105" />
+          <div class="service-card-content transition-all duration-300 group-hover:-translate-y-2">
+            <h3 class="text-xl serif-font text-gray-900 mb-2">Premium Venues</h3>
+            <p class="text-gray-500 text-sm font-light leading-relaxed mb-4">Choose between our lush Garden Setups or elegant Big Tents, designed to host grand ceremonies and receptions.</p>
+            <div class="flex items-center text-rose-500 text-xs font-medium uppercase tracking-wider">
+              <div class="w-8 h-px bg-rose-500 mr-3"></div>
+              Learn more
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="reveal delay-200 group cursor-pointer">
+          <img src="1.PNG" alt="Custom Decoration" class="service-card-image transition-transform duration-700 group-hover:scale-105" />
+          <div class="service-card-content transition-all duration-300 group-hover:-translate-y-2">
+            <h3 class="text-xl serif-font text-gray-900 mb-2">Custom Decoration</h3>
+            <p class="text-gray-500 text-sm font-light leading-relaxed mb-4">High-end, bespoke floral arrangements and venue styling tailored to your unique aesthetic and theme.</p>
+            <div class="flex items-center text-rose-500 text-xs font-medium uppercase tracking-wider">
+              <div class="w-8 h-px bg-rose-500 mr-3"></div>
+              Learn more
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="reveal delay-300 group cursor-pointer">
+          <img src="7.PNG" alt="Outside Catering" class="service-card-image transition-transform duration-700 group-hover:scale-105" />
+          <div class="service-card-content transition-all duration-300 group-hover:-translate-y-2">
+            <h3 class="text-xl serif-font text-gray-900 mb-2">Outside Catering</h3>
+            <p class="text-gray-500 text-sm font-light leading-relaxed mb-4">Exceptional culinary experiences. We provide full catering services and drinks to delight your guests.</p>
+            <div class="flex items-center text-rose-500 text-xs font-medium uppercase tracking-wider">
+              <div class="w-8 h-px bg-rose-500 mr-3"></div>
+              Learn more
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-8 reveal delay-300">
+        <a href="#contact" class="inline-block border border-rose-500 text-rose-500 px-8 py-3 text-sm font-semibold tracking-widest hover:bg-rose-500 hover:text-white transition-colors">
+          SEE MORE SERVICES
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 reveal">
+      <div class="relative h-[500px] w-full overflow-hidden group">
+        <img 
+          src="6.PNG" 
+          alt="Wedding Celebration" 
+          class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+        />
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors duration-500"></div>
+        
+        <div class="absolute bottom-10 right-10 flex items-center space-x-4 cursor-pointer">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg transform transition-transform hover:scale-110">
+            <i data-lucide="play" class="text-rose-500 w-6 h-6 ml-1" fill="currentColor"></i>
+          </div>
+          <span class="text-white font-medium tracking-wide text-lg drop-shadow-md">Watch Video</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+      
+      <div class="reveal">
+        <div class="serif-font text-3xl font-bold tracking-wider mb-6 text-white">
+          Gabriella<span class="text-rose-500">Events</span>
+        </div>
+        <p class="text-gray-400 font-light text-sm leading-relaxed max-w-sm">
+          Elevating Kigali weddings from simple social gatherings to premium, authoritative event experiences. Secure your date with the premier venue choice for locals and the diaspora.
+        </p>
+      </div>
+
+      <div class="reveal delay-100">
+        <h4 class="text-lg serif-font mb-6 border-b border-gray-700 pb-2 inline-block">Contact & Location</h4>
+        <ul class="space-y-4 text-gray-300 font-light text-sm">
+          <li class="flex items-start">
+            <i data-lucide="map-pin" class="w-5 h-5 text-rose-500 mr-3 mt-0.5 shrink-0"></i>
+            <span>Kimironko sangano KG 83 ST,<br/>Kigali, Rwanda</span>
+          </li>
+          <li class="flex items-center">
+            <i data-lucide="phone" class="w-5 h-5 text-rose-500 mr-3 shrink-0"></i>
+            <span>+250 782 878 242 <br/> +250 786 520 513 (WhatsApp)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="reveal delay-200">
+        <h4 class="text-lg serif-font mb-6 border-b border-gray-700 pb-2 inline-block">Book Your Venue</h4>
+        <p class="text-gray-400 font-light text-sm mb-4">
+          Ready to secure the perfect location? Contact us today to request a quote and check availability.
+        </p>
+        <a href="https://wa.me/250782878242" target="_blank" rel="noreferrer" class="inline-block bg-rose-500 text-white px-6 py-3 text-sm font-semibold tracking-wider hover:bg-rose-600 transition-colors w-full text-center">
+          CHAT ON WHATSAPP
+        </a>
+        <div class="mt-6 flex space-x-4">
+          <a href="https://instagram.com/gabriella_events_vip" target="_blank" rel="noreferrer" class="text-gray-400 hover:text-rose-500 transition-colors">
+            <i data-lucide="instagram" class="w-6 h-6"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center text-gray-600 text-xs border-t border-gray-800 pt-8 mt-8">
+      &copy; <span id="current-year"></span> Gabriella Events Kigali. All rights reserved. Built for Authority.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Set current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Navbar Scroll Logic
+    const navbar = document.getElementById('navbar');
+    const logoText = document.getElementById('logo-text');
+    const desktopMenu = document.getElementById('desktop-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-white', 'shadow-md', 'py-3');
+        navbar.classList.remove('bg-transparent', 'py-5');
+        
+        logoText.classList.add('text-rose-500');
+        logoText.classList.remove('text-white');
+        
+        desktopMenu.classList.add('text-gray-700');
+        desktopMenu.classList.remove('text-white');
+        
+        mobileMenuIcon.classList.add('text-gray-800');
+        mobileMenuIcon.classList.remove('text-white');
+      } else {
+        navbar.classList.remove('bg-white', 'shadow-md', 'py-3');
+        navbar.classList.add('bg-transparent', 'py-5');
+        
+        logoText.classList.remove('text-rose-500');
+        logoText.classList.add('text-white');
+        
+        desktopMenu.classList.remove('text-gray-700');
+        desktopMenu.classList.add('text-white');
+        
+        mobileMenuIcon.classList.remove('text-gray-800');
+        mobileMenuIcon.classList.add('text-white');
+      }
+    });
+
+    // Scroll Reveal Animation Logic
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.15,
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    const elements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    elements.forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
